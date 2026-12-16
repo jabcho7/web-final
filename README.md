@@ -38,6 +38,7 @@
 보낸 PR(아웃바운드: 내 플러스원을 받아 간 사람)
 
 | 받아 간 사람 아이디 | PR 링크 |
+| --- | --- |
 | nazign | web-final-nazign |
 | tnals0522 | web-final-tnals0522 |
 | hwakiki | web-final-hwakiki |
