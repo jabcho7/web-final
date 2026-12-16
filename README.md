@@ -38,15 +38,18 @@
 보낸 PR(아웃바운드: 내 플러스원을 받아 간 사람)
 
 | 받아 간 사람 아이디 | PR 링크 |
-|---|---|
 | nazign | web-final-nazign |
+| tnals0522 | web-final-tnals0522 |
+| hwakiki | web-final-hwakiki |
 | junwoo7420 | web-final-junwoo7420 |
+| chob334-cpu | web-final-chob334-cpu |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
 | nazign | 날씨네 | web-final-nazign |
+| chob334-cpu | 자리요 | web-final-chob334-cpu |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :  1. 검색 시 지도 비율이 너무 커 멀리 있는 영화관은 안 보인다
